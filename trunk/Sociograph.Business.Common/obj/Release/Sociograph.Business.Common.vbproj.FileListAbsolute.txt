@@ -1,0 +1,18 @@
+C:\Proyectos\trunk\Sociograph.Business.Common\bin\Release\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph.Business.Common\bin\Release\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\Sociograph.Business.Common\bin\Release\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.Resources.resources
+C:\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.Business.Common\bin\Release\Sociograph.Business.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.Business.Common\bin\Release\Sociograph.Business.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.Business.Common\bin\Release\Sociograph.Business.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.vbprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.Resources.resources
+F:\Software SG\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.vbproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.vbproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.Business.Common\obj\Release\Sociograph.Business.Common.pdb

@@ -1,0 +1,30 @@
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.UI.Common.dll
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.UI.Common.pdb
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.UI.Common.xml
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Release\IconMM.Charting.dll
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Release\IconMM.Charting.pdb
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Resources.resources
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.dll
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.xml
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.pdb
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.vbprojResolveAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.UI.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.UI.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.UI.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Release\IconMM.Charting.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.Business.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Release\IconMM.Charting.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.Business.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Release\Sociograph.Business.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.vbprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Resources.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.vbproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.vbproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.vbproj.CopyComplete
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Release\Sociograph.UI.Common.pdb

@@ -1,0 +1,317 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Sociograph.UI.ChartingForms
+</name>
+</assembly>
+<members>
+<member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources._66246">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.back">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.backts">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.btn_guardar">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.checkall">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.info">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.line_chart">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.lock_blue16">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.lock_blueX16">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.ordenate">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.PanelArrow">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.togglechecks">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.My.Resources.Resources.visible">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="T:Sociograph.UI.ChartingForms.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.Animated">
+	<summary>Run the animation effect when focused</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.AnimationSpeed">
+	<summary>Animation cycle speed</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.AnimationSize">
+	<summary>Percentage of size of sprite height/width to track height/width [min .05 - max .2]</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.BackgroundImage">
+	<summary>Use an image for the slider background</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.ButtonAccentColor">
+	<summary>Modify button accent color</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.ButtonBorderColor">
+	<summary>Modify button border color</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.ButtonColor">
+	<summary>Modify button base color</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.ButtonCornerRadius">
+	<summary>Adjusts the slider buttons corner radius</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.ButtonSize">
+	<summary>Modify slider button size</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.ButtonStyle">
+	<summary>Set the button style</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.IsInited">
+	<summary>Returns the property initiated state</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.LargeChange">
+	<summary>The number of clicks the slider moves in response to mouse clicks or pageup/pagedown</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.Maximum">
+	<summary>The maximum value for the position of the slider</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.MaxSize">
+	<summary>The maximum Size value for the control</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.Minimum">
+	<summary>The minimum value for the position of the slider</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.MinSize">
+	<summary>The minimum Size value for the control</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.Orientation">
+	<summary>The orientation of the control</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.PrecisionValue">
+	<summary>Returns the slider position to a floating point, requires SmoothScrolling set to true</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.ShowButtonOnHover">
+	<summary>Show the slider button only when control is focused or mouse is hovering</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.SliderFlyOut">
+	<summary>Enable the flyout caption window</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.SmallChange">
+	<summary>The number of positions the slider movers in response to arrow keys</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.SmoothScrolling">
+	<summary>Run the animation effect when focused</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.TickColor">
+	<summary>Modify slider tick color</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.TickStyle">
+	<summary>Select the tickstyle</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.TickType">
+	<summary>Select the tick drawing style</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.TrackBorderColor">
+	<summary>Modify slider border color</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.TrackDepth">
+	<summary>Adjust the slider track depth</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.TrackFillColor">
+	<summary>Set the track fill color</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.TrackProgressColor">
+	<summary>Set the track progress color</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.TrackShadow">
+	<summary>Enable track border shadow</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.TrackShadowColor">
+	<summary>Modify track shadow color</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.TrackStyle">
+	<summary>Modify the display style of track</summary>
+</member><member name="P:Sociograph.UI.ChartingForms.MediaSlider.Value">
+	<summary>The position of the slider</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DrawSlider">
+	<summary>Drawing hub</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DrawBackGround(System.Drawing.Graphics,System.Drawing.Rectangle)">
+	<summary>Backfill the buffer</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DrawBrightImage(System.Drawing.Graphics,System.Drawing.Image,System.Drawing.Rectangle,System.Single)">
+	<summary>Adjust gamma of an image [not used]</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DrawDisabledImage(System.Drawing.Graphics,System.Drawing.Image,System.Drawing.Rectangle)">
+	<summary>Draw a disabled image using the control</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DrawImage(System.Drawing.Graphics,System.Drawing.Image,System.Drawing.Rectangle)">
+	<summary>Draw an unaltered image</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DrawTicks(System.Drawing.Graphics,System.Drawing.Rectangle)">
+	<summary>Draw the slider ticks</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DrawTrack">
+	<summary>Draw slider and background dc</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.CreateButtonBitmap">
+	<summary>Create the button bitmap</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.CreateGraphicsObjects">
+	<summary>Create graphics objects</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.CreateSprite">
+	<summary>create the animations sprite</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.CreateTrack">
+	<summary>Create the track dc</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DestroyGraphicsObjects">
+	<summary>Destroy grahics objects</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DestroySprite">
+	<summary>Destroy animation sprite</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DrawPulseSprite(System.IntPtr,System.Drawing.Bitmap,System.Drawing.Rectangle,System.Single)">
+	<summary>Draws the line sprite</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.AlphaBlend(System.Drawing.Graphics,System.Drawing.Bitmap,System.Drawing.Rectangle,System.Single)">
+	<summary>AlphaBlend an image, alpha .1-1</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.CalculateMaximumSize">
+	<summary>Maximun size based on control options</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.CalculateMinimumSize">
+	<summary>Minimum size based on control options</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.CreateRoundPath(System.Drawing.Graphics,System.Drawing.Rectangle)">
+	<summary>Create a round GraphicsPath [not used]</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.CreateRoundRectanglePath(System.Drawing.Graphics,System.Drawing.Rectangle,System.Single)">
+	<summary>Create a rounded rectangle GraphicsPath</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.DefaultButtonSize(Sociograph.UI.ChartingForms.MediaSlider.ButtonType)">
+	<summary>Set default button sizes</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.GetButtonRectangle">
+	<summary>Return button size and coordinates</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.GetTrackRectangle">
+	<summary>Return track size and coordinates</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.Increment">
+	<summary>Exact size between ticks</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.IncrementOffset">
+	<summary>Offset number if Minimum and Maximum are negative to positive integers</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.IncrementScale">
+	<summary>The total number of tick increments</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.IncrementalValue">
+	<summary>The incremental size between the Minimum and Value</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.Mod(System.Int32,System.Int32)">
+	<summary>Modulus returns true if divisible with no remainder</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.PosFromValue(System.Int32)">
+	<summary>Return position coordinates from value</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.PropertyChange">
+	<summary>Repaint and optionally resize</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.Repaint">
+	<summary>Repaint the control</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.ResizeThis">
+	<summary>Resize the control via alignments and options</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.ScrollChange(Sociograph.UI.ChartingForms.MediaSlider.ChangeType,System.Boolean)">
+	<summary>Scroll by large or small change values</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.ValueFromPosition">
+	<summary>Estimate value from position</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.ScrollThis(System.Double)">
+	<summary>Scroll the slider to a position and set value</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.SliderHitTest">
+	<summary>Mouse Hit test</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.ValueFromPos(System.Double)">
+	<summary>The value at a provided position</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.GraphicsMode.#ctor(System.Drawing.Graphics,System.Drawing.Drawing2D.SmoothingMode)">
+	<summary>
+ Initialize a new instance of the class.
+ </summary>
+	<param name="g">Graphics instance.</param>
+	<param name="mode">Desired Smoothing mode.</param>
+</member><member name="M:Sociograph.UI.ChartingForms.MediaSlider.GraphicsMode.Dispose">
+	<summary>
+ Revert the SmoothingMode to original setting.
+ </summary>
+</member><member name="T:Sociograph.UI.ChartingForms.MediaSlider.GraphicsMode">
+	<summary>Maintains graphic object state</summary>
+</member><member name="T:Sociograph.UI.ChartingForms.MediaSlider.FadeTimer">
+	<summary>Effect timer class</summary>
+</member><member name="T:Sociograph.UI.ChartingForms.MediaSlider.cStoreDc">
+	<summary>DC buffer class</summary>
+</member><member name="T:Sociograph.UI.ChartingForms.Drawing.GFXConversionException">
+	<summary>
+ Color Util Exception
+ </summary>
+</member><member name="F:Sociograph.UI.ChartingForms.Drawing.HSL._h">
+	<summary>
+ private hue
+ </summary>
+</member><member name="F:Sociograph.UI.ChartingForms.Drawing.HSL._s">
+	<summary>
+ private saturation
+ </summary>
+</member><member name="F:Sociograph.UI.ChartingForms.Drawing.HSL._l">
+	<summary>
+ private luminance
+ </summary>
+</member><member name="M:Sociograph.UI.ChartingForms.Drawing.HSL.#ctor(System.Drawing.Color)">
+	<summary>
+ Constructor with ARGB color
+ </summary>
+	<param name="color">System.Drawing.Color value</param>
+</member><member name="M:Sociograph.UI.ChartingForms.Drawing.HSL.#ctor(System.Byte,System.Byte,System.Byte)">
+	<summary>
+ Constructor with RGB color
+ </summary>
+	<param name="r">Red component with a value from 0 to 255</param>
+	<param name="g">Green component with a value from 0 to 255</param>
+	<param name="b">Blue component with a value from 0 to 255</param>
+</member><member name="M:Sociograph.UI.ChartingForms.Drawing.HSL.#ctor(System.Double,System.Double,System.Double)">
+	<summary>
+ Constructor with HSL
+ </summary>
+	<param name="Hue">Varies from magenta - red - yellow - green - cyan - blue - magenta, described as an angle around a circle from 0.0 - 360.0 degrees</param>
+	<param name="Saturation">Varies from 0.0 and 1.0 and describes how "grey" the colour is, with 0 being completely unsaturated (grey, white or black) and 1 being completely saturated</param>
+	<param name="Luminance">Varies from 0.0 and 1.0 and ranges from black at 0.0, through the standard colour itself at 0.5 to white at 1.0</param>
+</member><member name="M:Sociograph.UI.ChartingForms.Drawing.HSL.HSLHelper(System.Double,System.Double,System.Double)">
+	<summary>
+ HSL Helper
+ </summary>
+	<param name="Hue">Varies from magenta - red - yellow - green - cyan - blue - magenta, described as an angle around a circle from 0.0 - 360.0 degrees</param>
+	<param name="Saturation">Varies from 0.0 and 1.0 and describes how "grey" the colour is, with 0 being completely unsaturated (grey, white or black) and 1 being completely saturated</param>
+	<param name="Luminance">Varies from 0.0 and 1.0 and ranges from black at 0.0, through the standard colour itself at 0.5 to white at 1.0</param>
+</member><member name="M:Sociograph.UI.ChartingForms.Drawing.HSL.SetHelper(System.Double)">
+	<summary>
+ Set helper function
+ </summary>
+	<param name="value">value that must be between 0 and 1</param>
+	<returns>double value</returns>
+</member><member name="P:Sociograph.UI.ChartingForms.Drawing.HSL.H">
+	<summary>
+ Gets or sets the Hue value
+ </summary>
+</member><member name="P:Sociograph.UI.ChartingForms.Drawing.HSL.S">
+	<summary>
+ Gets or sets the Saturation value
+ </summary>
+</member><member name="P:Sociograph.UI.ChartingForms.Drawing.HSL.L">
+	<summary>
+ Gets or sets the Luminance value
+ </summary>
+</member><member name="P:Sociograph.UI.ChartingForms.Drawing.HSL.Color">
+	<summary>
+		<para>Convert from the current HSL to RGB</para>
+		<para>http://en.wikipedia.org/wiki/HSV_color_space#Conversion_from_HSL_to_RGB</para>
+	</summary>
+</member><member name="M:Sociograph.UI.ChartingForms.Drawing.HSL.BrightnessHelper(System.Double)">
+	<summary>
+ Modify the current HSL brightness
+ </summary>
+	<param name="brightness">brightness value</param>
+	<returns>HSL</returns>
+</member><member name="M:Sociograph.UI.ChartingForms.Drawing.HSL.Brightness(System.Double)">
+	<summary>
+ Modify the current HSL brightness
+ </summary>
+	<param name="value">brightness value</param>
+	<returns>HSL</returns>
+</member><member name="M:Sociograph.UI.ChartingForms.Drawing.HSL.BrightnessC(System.Double)">
+	<summary>
+ Modify the current HSL brightness
+ </summary>
+	<param name="brightness">brightness value</param>
+	<returns>Color</returns>
+</member><member name="T:Sociograph.UI.ChartingForms.Drawing.HSL">
+	<summary>
+ HSL (Hue/Saturation/Luminance) Class
+ </summary>
+</member>
+</members>
+</doc>

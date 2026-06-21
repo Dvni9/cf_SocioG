@@ -1,0 +1,82 @@
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.vbprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormMain.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormUnexpectedError.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormIndiMeta.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormMBIndividuo.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormNuevoIndividuo.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormSelIndividuo.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormMBMetaColec.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormNuevoMetaColec.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormSelMetaColec.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormMetadatos_Colecciones_Data.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormMBMetadato.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormNuevoMetadato.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormSelMetadato.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.Resources.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormControlSesion.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormNuevoSesion.resources
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.exe
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.xml
+C:\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Assets\BG_Sociograph.jpg
+C:\Proyectos\trunk\SociographSlim\bin\Debug\SociographSlim.exe.config
+C:\Proyectos\trunk\SociographSlim\bin\Debug\SociographSlim.exe
+C:\Proyectos\trunk\SociographSlim\bin\Debug\SociographSlim.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\SociographSlim.xml
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Icon Library.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\IconMM.Forms.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Ionic.Zip.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.Business.JCamp.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.Data.SQLite.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.UI.ChartingForms.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.UI.Common.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\StructureMap.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\IconMM.Charting.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\ZedGraph.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\AxInterop.WMPLib.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\NCalc.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\fastJSON.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Interop.WMPLib.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\EPPlus.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\System.Data.SQLite.dll
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.Business.JCamp.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.Business.JCamp.xml
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.UI.ChartingForms.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.UI.ChartingForms.xml
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.UI.Common.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.UI.Common.xml
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.Data.SQLite.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Sociograph.Data.SQLite.xml
+C:\Proyectos\trunk\SociographSlim\bin\Debug\Icon Library.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\IconMM.Forms.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\StructureMap.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\IconMM.Charting.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\ZedGraph.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\fastJSON.pdb
+C:\Proyectos\trunk\SociographSlim\bin\Debug\System.Data.SQLite.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.vbprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormMain.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormUnexpectedError.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormIndiMeta.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormMBIndividuo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormNuevoIndividuo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormSelIndividuo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormMBMetaColec.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormNuevoMetaColec.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormSelMetaColec.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormMetadatos_Colecciones_Data.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormMBMetadato.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormNuevoMetadato.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormSelMetadato.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.Resources.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormControlSesion.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\Sociograph.FormNuevoSesion.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.vbproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.vbproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.exe
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SociographSlim\obj\x86\Debug\SociographSlim.pdb

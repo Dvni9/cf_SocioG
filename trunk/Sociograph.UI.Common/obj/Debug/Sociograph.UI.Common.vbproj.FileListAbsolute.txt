@@ -1,0 +1,46 @@
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.UI.Common.dll
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.UI.Common.pdb
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.UI.Common.xml
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\IconMM.Charting.dll
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\IconMM.Charting.pdb
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Resources.resources
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.dll
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.xml
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.pdb
+C:\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.vbprojResolveAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.UI.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.UI.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.UI.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\IconMM.Charting.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.Business.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\IconMM.Charting.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.Business.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.Business.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.vbprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Resources.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.vbproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.vbproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.vbproj.CopyComplete
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.UI.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.UI.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.UI.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\IconMM.Charting.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.Business.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\IconMM.Charting.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.Business.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\bin\Debug\Sociograph.Business.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.vbprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Resources.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.vbproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.vbproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.vbproj.CopyComplete
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.Common\obj\Debug\Sociograph.UI.Common.pdb

@@ -1,0 +1,8 @@
+<Rules xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0">
+  <Rule name="CustomItem" feature="default" exclude="true">
+    <Access>All</Access>
+    <Target>Properties</Target>
+    <Pattern>*CustomItem::*</Pattern>
+    <Description></Description>
+  </Rule>
+</Rules>

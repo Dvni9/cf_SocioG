@@ -1,0 +1,16 @@
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Release\Sociograph.Business.JCamp.Tests.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Release\Sociograph.Business.JCamp.Tests.pdb
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Release\Sociograph.Business.JCamp.Tests.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Release\nunit.framework.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Release\Sociograph.Business.JCamp.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Release\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Release\Sociograph.Business.JCamp.pdb
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Release\Sociograph.Business.JCamp.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Release\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Release\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Release\Sociograph.Business.JCamp.Tests.vbprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Release\Sociograph.Business.JCamp.Tests.Resources.resources
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Release\Sociograph.Business.JCamp.Tests.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Release\Sociograph.Business.JCamp.Tests.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Release\Sociograph.Business.JCamp.Tests.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Release\Sociograph.Business.JCamp.Tests.pdb

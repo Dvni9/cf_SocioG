@@ -1,0 +1,11 @@
+C:\Proyectos\trunk\IconMM.Charting\bin\Debug\IconMM.Charting.dll
+C:\Proyectos\trunk\IconMM.Charting\bin\Debug\IconMM.Charting.pdb
+C:\Proyectos\trunk\IconMM.Charting\obj\Debug\IconMM.Charting.dll
+C:\Proyectos\trunk\IconMM.Charting\obj\Debug\IconMM.Charting.pdb
+C:\Proyectos\trunk\IconMM.Charting\obj\Debug\IconMM.Charting.csprojResolveAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\IconMM.Charting\bin\Debug\IconMM.Charting.dll
+F:\Software SG\Proyectos\trunk\IconMM.Charting\bin\Debug\IconMM.Charting.pdb
+F:\Software SG\Proyectos\trunk\IconMM.Charting\obj\Debug\IconMM.Charting.csprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\IconMM.Charting\obj\Debug\IconMM.Charting.csproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\IconMM.Charting\obj\Debug\IconMM.Charting.dll
+F:\Software SG\Proyectos\trunk\IconMM.Charting\obj\Debug\IconMM.Charting.pdb

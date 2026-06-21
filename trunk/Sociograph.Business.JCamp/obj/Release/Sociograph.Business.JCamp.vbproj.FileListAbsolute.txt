@@ -1,0 +1,26 @@
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.JCamp.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.JCamp.pdb
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.JCamp.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.vbprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.Resources.resources
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.JCamp.dll
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.JCamp.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.JCamp.xml
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Release\Sociograph.Business.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.vbprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.Resources.resources
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.vbproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.vbproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.vbproj.CopyComplete
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.dll
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.xml
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Release\Sociograph.Business.JCamp.pdb

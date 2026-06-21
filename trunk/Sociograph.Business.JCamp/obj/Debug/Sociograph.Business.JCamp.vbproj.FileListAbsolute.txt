@@ -1,0 +1,40 @@
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.vbprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.Resources.resources
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.JCamp.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.JCamp.pdb
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.JCamp.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.JCamp.dll
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.JCamp.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.JCamp.xml
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.vbprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.Resources.resources
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.vbproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.vbproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.vbproj.CopyComplete
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.dll
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.xml
+F:\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.JCamp.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.JCamp.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.JCamp.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\bin\Debug\Sociograph.Business.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.vbprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.Resources.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.vbproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.vbproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.vbproj.CopyComplete
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp\obj\Debug\Sociograph.Business.JCamp.pdb

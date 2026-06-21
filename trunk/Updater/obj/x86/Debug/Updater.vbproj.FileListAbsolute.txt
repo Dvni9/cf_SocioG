@@ -1,0 +1,24 @@
+C:\Proyectos\trunk\Updater\obj\x86\Debug\Updater.Resources.resources
+C:\Proyectos\trunk\Updater\obj\x86\Debug\Updater.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\Updater\bin\Debug\Updater.exe
+C:\Proyectos\trunk\Updater\bin\Debug\Updater.pdb
+C:\Proyectos\trunk\Updater\bin\Debug\Updater.xml
+C:\Proyectos\trunk\Updater\bin\Debug\Renci.SshNet.xml
+C:\Proyectos\trunk\Updater\obj\x86\Debug\Updater.vbprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\Updater\obj\x86\Debug\Updater.exe
+C:\Proyectos\trunk\Updater\obj\x86\Debug\Updater.xml
+C:\Proyectos\trunk\Updater\obj\x86\Debug\Updater.pdb
+C:\Proyectos\trunk\Updater\bin\Debug\Renci.SshNet.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\bin\Debug\Updater.exe
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\bin\Debug\Updater.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\bin\Debug\Updater.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\bin\Debug\Renci.SshNet.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\bin\Debug\Renci.SshNet.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\obj\x86\Debug\Updater.vbprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\obj\x86\Debug\Updater.Resources.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\obj\x86\Debug\Updater.vbproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\obj\x86\Debug\Updater.vbproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\obj\x86\Debug\Updater.vbproj.CopyComplete
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\obj\x86\Debug\Updater.exe
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\obj\x86\Debug\Updater.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Updater\obj\x86\Debug\Updater.pdb

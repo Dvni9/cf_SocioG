@@ -1,0 +1,225 @@
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.exe.config
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.vbprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormControlador.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormUnexpectedError.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMain.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormIndiMeta.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBIndividuo.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoIndividuo.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelIndividuo.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBMarcas_tipo.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoMarcas_tipo.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelMarcas_tipo.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBMetaColec.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoMetaColec.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelMetaColec.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMetadatos_Colecciones_Data.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBMetadato.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoMetadato.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelMetadato.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.Resources.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBSensor.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoSensor.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelSensor.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormControlSesion.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMarkSelection.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBSesion.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMultipleSessionSelection.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoSesion.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelSesion.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSessionImport.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBTrabajo.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoTrabajo.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelTrabajo.resources
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.exe
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.xml
+C:\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\Assets\BG_Sociograph.jpg
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.exe
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.xml
+C:\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\Icon Library.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Charting.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Forms.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\Ionic.Zip.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.JCamp.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.ChartingForms.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.Common.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\StructureMap.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\ZedGraph.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\AxInterop.WMPLib.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\NCalc.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\fastJSON.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\Interop.WMPLib.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\EPPlus.dll
+C:\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.xml
+C:\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Charting.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.JCamp.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.JCamp.xml
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.ChartingForms.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.ChartingForms.xml
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.Common.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.Common.xml
+C:\Proyectos\trunk\Sociograph\bin\Debug\ZedGraph.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\Icon Library.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Forms.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\StructureMap.pdb
+C:\Proyectos\trunk\Sociograph\bin\Debug\fastJSON.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Assets\BG_Sociograph.jpg
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.exe.config
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.exe
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.xml
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Icon Library.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Charting.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Forms.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Ionic.Zip.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.JCamp.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.ChartingForms.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\StructureMap.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\ZedGraph.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\NCalc.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\AxInterop.WMPLib.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\EPPlus.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\fastJSON.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Interop.WMPLib.dll
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.xml
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.dll.config
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Charting.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.JCamp.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.JCamp.xml
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.ChartingForms.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.ChartingForms.xml
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\ZedGraph.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Icon Library.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Forms.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\StructureMap.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\bin\Debug\fastJSON.pdb
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.vbprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormControlador.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormUnexpectedError.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMain.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormIndiMeta.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBIndividuo.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoIndividuo.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelIndividuo.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBMarcas_tipo.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoMarcas_tipo.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelMarcas_tipo.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBMetaColec.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoMetaColec.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelMetaColec.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMetadatos_Colecciones_Data.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBMetadato.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoMetadato.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelMetadato.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.Resources.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBSensor.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoSensor.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelSensor.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormControlSesion.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMarkSelection.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBSesion.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMultipleSessionSelection.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoSesion.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelSesion.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSessionImport.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBTrabajo.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoTrabajo.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelTrabajo.resources
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.vbproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.vbproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.vbproj.CopyComplete
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.exe
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.xml
+F:\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Assets\BG_Sociograph.jpg
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.exe.config
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.exe
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Icon Library.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Charting.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Forms.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Ionic.Zip.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.JCamp.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.ChartingForms.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\StructureMap.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\ZedGraph.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\NCalc.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\EPPlus.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\fastJSON.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Interop.WMPLib.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\CapaDatosSociograph.dll.config
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Charting.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.JCamp.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.Business.JCamp.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.ChartingForms.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.ChartingForms.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Sociograph.UI.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\ZedGraph.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\Icon Library.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\IconMM.Forms.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\StructureMap.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\bin\Debug\fastJSON.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.vbprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormControlador.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormUnexpectedError.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMain.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormIndiMeta.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBIndividuo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoIndividuo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelIndividuo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBMarcas_tipo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoMarcas_tipo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelMarcas_tipo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBMetaColec.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoMetaColec.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelMetaColec.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMetadatos_Colecciones_Data.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBMetadato.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoMetadato.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelMetadato.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.Resources.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBSensor.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoSensor.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelSensor.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormControlSesion.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMarkSelection.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBSesion.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMultipleSessionSelection.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoSesion.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelSesion.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSessionImport.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormMBTrabajo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormNuevoTrabajo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.FormSelTrabajo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.vbproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.vbproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.vbproj.CopyComplete
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.exe
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph\obj\x86\Debug\Sociograph.pdb

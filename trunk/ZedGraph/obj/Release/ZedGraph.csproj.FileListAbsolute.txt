@@ -1,0 +1,20 @@
+C:\Proyectos\bin\Release\ZedGraph.dll
+C:\Proyectos\bin\Release\ZedGraph.pdb
+C:\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.csprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.ZedGraphControl.resources
+C:\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.ZedGraph.ZedGraphControl.resources
+C:\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.ZedGraph.ZedGraphLocale.resources
+C:\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.csproj.GenerateResource.Cache
+C:\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.dll
+C:\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.pdb
+F:\Software SG\Proyectos\bin\Release\ZedGraph.dll
+F:\Software SG\Proyectos\bin\Release\ZedGraph.pdb
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.csprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.ZedGraphControl.resources
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.ZedGraph.ZedGraphControl.resources
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.ZedGraph.ZedGraphLocale.resources
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.csproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.csproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.csproj.CopyComplete
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.dll
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Release\ZedGraph.pdb

@@ -1,0 +1,154 @@
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.ChartingForms.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.ChartingForms.pdb
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.ChartingForms.xml
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\EPPlus.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\fastJSON.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Charting.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Forms.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\NCalc.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.Common.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\StructureMap.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\ZedGraph.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Charting.pdb
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.Common.pdb
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.Common.xml
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\ZedGraph.pdb
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\fastJSON.pdb
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Forms.pdb
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\StructureMap.pdb
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Interop.WMPLib.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\AxInterop.WMPLib.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Interop.WMPLib.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\AxInterop.WMPLib.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbproj.ResolveComReference.cache
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDataRemoval.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDataSwap.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FilterSelection.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormAddMarker.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormChartScaleView.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormChartAreaUnitConversion.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDataSampleRate.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDemo.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDemoSettings.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormExperiences.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormExporter.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormFilter.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormGraph.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormMarkers.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.Resources.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormVideo.resources
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.xml
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.pdb
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.JCamp.dll
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.JCamp.pdb
+C:\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.JCamp.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.ChartingForms.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.ChartingForms.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.ChartingForms.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\EPPlus.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\fastJSON.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Charting.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Forms.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\NCalc.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.JCamp.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.Common.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\StructureMap.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\ZedGraph.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Charting.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.JCamp.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.JCamp.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.Common.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.Common.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\ZedGraph.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\fastJSON.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Forms.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\StructureMap.pdb
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Interop.WMPLib.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\AxInterop.WMPLib.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Interop.WMPLib.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\AxInterop.WMPLib.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbproj.ResolveComReference.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDataRemoval.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDataSwap.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FilterSelection.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormAddMarker.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormChartScaleView.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormChartAreaUnitConversion.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDataSampleRate.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDemo.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDemoSettings.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormExperiences.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormExporter.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormFilter.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormGraph.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormMarkers.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.Resources.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormVideo.resources
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbproj.CopyComplete
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.dll
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.xml
+F:\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.ChartingForms.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.ChartingForms.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.ChartingForms.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\EPPlus.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\fastJSON.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Charting.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Forms.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\NCalc.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.JCamp.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\StructureMap.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\ZedGraph.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Charting.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.JCamp.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.Business.JCamp.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Sociograph.UI.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\ZedGraph.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\fastJSON.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\IconMM.Forms.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\StructureMap.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\Interop.WMPLib.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Interop.WMPLib.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbproj.ResolveComReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDataRemoval.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDataSwap.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FilterSelection.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormAddMarker.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormChartScaleView.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormChartAreaUnitConversion.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDataSampleRate.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDemo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormDemoSettings.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormExperiences.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormExporter.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormFilter.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormGraph.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormMarkers.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.Resources.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.FormVideo.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.vbproj.CopyComplete
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.UI.ChartingForms\obj\Debug\Sociograph.UI.ChartingForms.pdb

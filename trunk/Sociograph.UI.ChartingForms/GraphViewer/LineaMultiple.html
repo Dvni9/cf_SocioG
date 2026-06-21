@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+    <link rel="stylesheet" type="text/css" href="LineaMultiple.css">
+    <script src="http://d3js.org/d3.v3.js" charset="utf-8"></script>
+    <!--<script src="http://d3js.org/d3.v3.min.js" charset="utf-8"></script>-->
+    <script src="LineaMultiple.js" charset="utf-8"></script>
+    <script type="text/javascript">  var chart={} </script>
+    <script type="text/javascript">
+        d3.csv('fdg.csv', function (error, data) {
+            columns = Object.keys(data[0]),  // then taking the first row object and getting an array of the keys          
+                data.forEach(function (d) {
+                    for (i = 0; i < columns.length; i++) {
+                        d[columns[i]] = + d[columns[i]]
+                    }
+                });
+
+            var objeto = {};
+            for (i = 1; i < columns.length; i++) {
+                str = columns[i]
+                objeto[columns[i]] = { column: columns[i] }
+            }
+            chart = makeLineChart(data, 'Tiempo', objeto);
+
+
+            chart.bind({ selector: "#chart-line1", chartSize: { height: 452, width: 960 }, axisLabels: { xAxis: 'Tiempo', yAxis: 'Valor' } });
+            chart.render();
+
+        });
+    </script>
+</head>
+
+<body>
+        <select id="selector" onchange="selecciona(chart)">
+                <option>EDL</option>
+                <option>EDR</option>
+                <option>Usuarios</option>
+                <option>Todo</option>
+                <option selected=true>General</option>
+            </select>
+           
+    <div class="chart-wrapper" id="chart-line1"></div>
+
+   
+
+  
+</body>
+
+</html>

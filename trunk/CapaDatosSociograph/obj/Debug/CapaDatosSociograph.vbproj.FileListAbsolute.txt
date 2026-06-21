@@ -1,0 +1,43 @@
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.Resources.resources
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.dll.config
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.dll
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.pdb
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.xml
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Debug\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Debug\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Debug\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.dll
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.xml
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.pdb
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.vbprojResolveAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.dll.config
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.dll
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.pdb
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.xml
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\Sociograph.Business.Common.dll
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\Sociograph.Business.Common.pdb
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\Sociograph.Business.Common.xml
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.vbprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.Resources.resources
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.vbproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.vbproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.vbproj.CopyComplete
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.dll
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.xml
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.dll.config
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\CapaDatosSociograph.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\Sociograph.Business.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\Sociograph.Business.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Debug\Sociograph.Business.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.vbprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.Resources.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.vbproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.vbproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.vbproj.CopyComplete
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Debug\CapaDatosSociograph.pdb

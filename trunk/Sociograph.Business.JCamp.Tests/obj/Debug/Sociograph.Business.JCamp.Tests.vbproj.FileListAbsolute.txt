@@ -1,0 +1,34 @@
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.vbprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.Resources.resources
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.Tests.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.Tests.pdb
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.Tests.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\nunit.framework.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.pdb
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.dll
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.xml
+C:\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.Tests.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.Tests.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.Tests.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\nunit.framework.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.JCamp.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\bin\Debug\Sociograph.Business.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.vbprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.Resources.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.vbproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.vbproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.vbproj.CopyComplete
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Business.JCamp.Tests\obj\Debug\Sociograph.Business.JCamp.Tests.pdb

@@ -1,0 +1,65 @@
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.dll.config
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.dll
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.pdb
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.xml
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\EntityFramework.dll
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\EntityFramework.SqlServer.dll
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\Sociograph.Business.Common.dll
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.dll
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.EF6.dll
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.Linq.dll
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\Sociograph.Business.Common.pdb
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\Sociograph.Business.Common.xml
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\EntityFramework.xml
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\EntityFramework.SqlServer.xml
+D:\Proyectos\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.xml
+D:\Proyectos\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.vbprojResolveAssemblyReference.cache
+D:\Proyectos\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.Resources.resources
+D:\Proyectos\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.vbproj.GenerateResource.Cache
+D:\Proyectos\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.dll
+D:\Proyectos\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.xml
+D:\Proyectos\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.pdb
+C:\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.dll
+C:\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.xml
+C:\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.pdb
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.dll.config
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.dll
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.pdb
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.xml
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\EntityFramework.dll
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\EntityFramework.SqlServer.dll
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.dll
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\EntityFramework.xml
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\EntityFramework.SqlServer.xml
+C:\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.xml
+C:\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.vbprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.Resources.resources
+C:\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.vbproj.GenerateResource.Cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.dll.config
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Data.SQLite.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\EntityFramework.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Business.Common.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Business.Common.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\Sociograph.Business.Common.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\EntityFramework.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\bin\Debug\System.Data.SQLite.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.vbprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.Resources.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.vbproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.vbproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.vbproj.CopyComplete
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\Sociograph.Data.SQLite\obj\x86\Debug\Sociograph.Data.SQLite.pdb

@@ -1,0 +1,58 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Sociograph.Business.Common
+</name>
+</assembly>
+<members>
+<member name="P:Sociograph.Business.Common.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:Sociograph.Business.Common.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:Sociograph.Business.Common.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="P:Sociograph.Business.Common.IO.MemoryTributary.block">
+	<summary>
+ The block of memory currently addressed by Position
+ </summary>
+</member><member name="P:Sociograph.Business.Common.IO.MemoryTributary.blockId">
+	<summary>
+ The id of the block currently addressed by Position
+ </summary>
+</member><member name="P:Sociograph.Business.Common.IO.MemoryTributary.blockOffset">
+	<summary>
+ The offset of the byte currently addressed by Position, into the block that contains it
+ </summary>
+</member><member name="M:Sociograph.Business.Common.IO.MemoryTributary.ToArray">
+	<summary>
+ Returns the entire content of the stream as a byte array. This is not safe because the call to new byte[] may 
+ fail if the stream is large enough. Where possible use methods which operate on streams directly instead.
+ </summary>
+	<returns>A byte[] containing the current data in the stream</returns>
+</member><member name="M:Sociograph.Business.Common.IO.MemoryTributary.ReadFrom(System.IO.Stream,System.Int64)">
+	<summary>
+ Reads length bytes from source into the this instance at the current position.
+ </summary>
+	<param name="source">The stream containing the data to copy</param>
+	<param name="length">The number of bytes to copy</param>
+</member><member name="M:Sociograph.Business.Common.IO.MemoryTributary.WriteTo(System.IO.Stream)">
+	<summary>
+ Writes the entire stream into destination, regardless of Position, which remains unchanged.
+ </summary>
+	<param name="destination">The stream to write the content of this stream to</param>
+</member><member name="T:Sociograph.Business.Common.IO.MemoryTributary">
+	<summary>
+ MemoryTributary is a re-implementation of MemoryStream that uses a dynamic list of byte arrays as a backing store, instead of a single byte array, the allocation
+ of which will fail for relatively small streams as it requires contiguous memory.
+ </summary>
+</member>
+</members>
+</doc>

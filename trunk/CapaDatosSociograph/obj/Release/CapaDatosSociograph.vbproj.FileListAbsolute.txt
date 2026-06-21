@@ -1,0 +1,28 @@
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Release\CapaDatosSociograph.dll.config
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Release\CapaDatosSociograph.dll
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Release\CapaDatosSociograph.pdb
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Release\CapaDatosSociograph.xml
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Release\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Release\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\CapaDatosSociograph\bin\Release\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.Resources.resources
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.dll
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.xml
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.pdb
+C:\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.vbprojResolveAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Release\CapaDatosSociograph.dll.config
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Release\CapaDatosSociograph.dll
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Release\CapaDatosSociograph.pdb
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Release\CapaDatosSociograph.xml
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Release\Sociograph.Business.Common.dll
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Release\Sociograph.Business.Common.pdb
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\bin\Release\Sociograph.Business.Common.xml
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.vbprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.Resources.resources
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.vbproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.vbproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.vbproj.CopyComplete
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.dll
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.xml
+F:\Software SG\Proyectos\trunk\CapaDatosSociograph\obj\Release\CapaDatosSociograph.pdb

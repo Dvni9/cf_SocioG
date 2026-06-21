@@ -1,0 +1,1097 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+CapaDatosSociograph
+</name>
+</assembly>
+<members>
+<member name="T:CapaDatosSociograph.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:CapaDatosSociograph.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:CapaDatosSociograph.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="T:CapaDatosSociograph.Experiencias">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Experiencias.CreateExperiencias(System.Int32,System.Int32)">
+ <summary>
+ Create a new Experiencias object.
+ </summary>
+ <param name="idExperiencias">Initial value of the IdExperiencias property.</param>
+ <param name="idSesion">Initial value of the IdSesion property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.IdExperiencias">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.IdSesion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.IdIndividuo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.IdSensores_Data_Left">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.IdSensores_Data_Right">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.Individuos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.IndividuosReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.Sensores_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.Sensores_DataReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.Sensores_Data1">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.Sensores_Data1Reference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.Sesiones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.SesionesReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.Experiencias_Trabajos_Metadata">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias.Marcas">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Experiencias_Trabajos_Metadata">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Experiencias_Trabajos_Metadata.CreateExperiencias_Trabajos_Metadata(System.Int32,System.Int32,System.Int32,System.Int32)">
+ <summary>
+ Create a new Experiencias_Trabajos_Metadata object.
+ </summary>
+ <param name="idExperiencia">Initial value of the IdExperiencia property.</param>
+ <param name="idExperiencias_Trabajos_Metadata">Initial value of the IdExperiencias_Trabajos_Metadata property.</param>
+ <param name="idTrabajos_Metadato">Initial value of the IdTrabajos_Metadato property.</param>
+ <param name="idMetadatos_Colecciones_Dato">Initial value of the IdMetadatos_Colecciones_Dato property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias_Trabajos_Metadata.IdExperiencia">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias_Trabajos_Metadata.IdExperiencias_Trabajos_Metadata">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias_Trabajos_Metadata.IdTrabajos_Metadato">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias_Trabajos_Metadata.IdMetadatos_Colecciones_Dato">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias_Trabajos_Metadata.Experiencias">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias_Trabajos_Metadata.ExperienciasReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias_Trabajos_Metadata.Metadatos_Colecciones_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias_Trabajos_Metadata.Metadatos_Colecciones_DataReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias_Trabajos_Metadata.Trabajos_Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Experiencias_Trabajos_Metadata.Trabajos_MetadatosReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Individuos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Individuos.CreateIndividuos(System.Int32)">
+ <summary>
+ Create a new Individuos object.
+ </summary>
+ <param name="idIndividuos">Initial value of the IdIndividuos property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Individuos.IdIndividuos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos.Nombre">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos.Experiencias">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos.Individuos_Metadatos_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Individuos_Metadatos_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Individuos_Metadatos_Data.CreateIndividuos_Metadatos_Data(System.Int32,System.Int32,System.Int32,System.Int32)">
+ <summary>
+ Create a new Individuos_Metadatos_Data object.
+ </summary>
+ <param name="idIndividuos_Metadatos_Data">Initial value of the IdIndividuos_Metadatos_Data property.</param>
+ <param name="idIndividuo">Initial value of the IdIndividuo property.</param>
+ <param name="idMetadato">Initial value of the IdMetadato property.</param>
+ <param name="idMetadatos_Colecciones_Dato">Initial value of the IdMetadatos_Colecciones_Dato property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Individuos_Metadatos_Data.IdIndividuos_Metadatos_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos_Metadatos_Data.IdIndividuo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos_Metadatos_Data.IdMetadato">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos_Metadatos_Data.IdMetadatos_Colecciones_Dato">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos_Metadatos_Data.Individuos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos_Metadatos_Data.IndividuosReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos_Metadatos_Data.Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos_Metadatos_Data.MetadatosReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos_Metadatos_Data.Metadatos_Colecciones_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Individuos_Metadatos_Data.Metadatos_Colecciones_DataReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Marcas">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Marcas.CreateMarcas(System.Int32,System.Int32)">
+ <summary>
+ Create a new Marcas object.
+ </summary>
+ <param name="idMarcas">Initial value of the IdMarcas property.</param>
+ <param name="idMarcas_Tipo">Initial value of the IdMarcas_Tipo property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.IdMarcas">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.IdMarcas_Tipo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.IdTrabajo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.IdSesion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.IdExperiencia">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.Denominacion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.Descripcion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.Inicio">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.Fin">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.Color">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.Experiencias">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.ExperienciasReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.Marcas_Tipo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.Marcas_TipoReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.Sesiones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.SesionesReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.Trabajos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas.TrabajosReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Marcas_Tipo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Marcas_Tipo.CreateMarcas_Tipo(System.Int32)">
+ <summary>
+ Create a new Marcas_Tipo object.
+ </summary>
+ <param name="idMarcas_tipo">Initial value of the IdMarcas_tipo property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Marcas_Tipo.IdMarcas_tipo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas_Tipo.Denominacion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Marcas_Tipo.Marcas">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Metadatos.CreateMetadatos(System.Int32,System.Int32)">
+ <summary>
+ Create a new Metadatos object.
+ </summary>
+ <param name="idMetadatos">Initial value of the IdMetadatos property.</param>
+ <param name="idMetadatos_Coleccion">Initial value of the IdMetadatos_Coleccion property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos.IdMetadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos.IdMetadatos_Coleccion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos.Denominacion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos.Descripcion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos.Predeterminado">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos.Individuos_Metadatos_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos.Metadatos_Colecciones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos.Metadatos_ColeccionesReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos.Trabajos_Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Metadatos_Colecciones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Metadatos_Colecciones.CreateMetadatos_Colecciones(System.Int32)">
+ <summary>
+ Create a new Metadatos_Colecciones object.
+ </summary>
+ <param name="idMetadatos_Colecciones">Initial value of the IdMetadatos_Colecciones property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones.IdMetadatos_Colecciones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones.Denominacion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones.Descripcion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones.Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones.Metadatos_Colecciones_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Metadatos_Colecciones_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Metadatos_Colecciones_Data.CreateMetadatos_Colecciones_Data(System.Int32,System.Int32,System.Boolean)">
+ <summary>
+ Create a new Metadatos_Colecciones_Data object.
+ </summary>
+ <param name="idMetadatos_Colecciones_Data">Initial value of the IdMetadatos_Colecciones_Data property.</param>
+ <param name="idMetadatos_Coleccion">Initial value of the IdMetadatos_Coleccion property.</param>
+ <param name="isDefaultValue">Initial value of the IsDefaultValue property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.IdMetadatos_Colecciones_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.IdMetadatos_Coleccion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.Denominacion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.Descripcion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.Value">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.IsDefaultValue">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.Experiencias_Trabajos_Metadata">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.Individuos_Metadatos_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.Metadatos_Colecciones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.Metadatos_ColeccionesReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Metadatos_Colecciones_Data.Trabajos_Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Sensores">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Sensores.CreateSensores(System.Int32,System.Int32)">
+ <summary>
+ Create a new Sensores object.
+ </summary>
+ <param name="idSensores">Initial value of the IdSensores property.</param>
+ <param name="idPulsera">Initial value of the IdPulsera property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Sensores.IdSensores">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores.Denominacion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores.Descripcion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores.IdPulsera">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores.Sensores_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Sensores_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Sensores_Data.CreateSensores_Data(System.Int32,System.Int32)">
+ <summary>
+ Create a new Sensores_Data object.
+ </summary>
+ <param name="idSensores_Data">Initial value of the IdSensores_Data property.</param>
+ <param name="idSensor">Initial value of the IdSensor property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Sensores_Data.IdSensores_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores_Data.IdSensor">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores_Data.Session_data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores_Data.Experiencias">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores_Data.Experiencias1">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores_Data.Sensores">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores_Data.SensoresReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores_Data.Sesiones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sensores_Data.Sesiones1">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Sesiones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Sesiones.CreateSesiones(System.Int32,System.Int32)">
+ <summary>
+ Create a new Sesiones object.
+ </summary>
+ <param name="idSesiones">Initial value of the IdSesiones property.</param>
+ <param name="idTrabajo">Initial value of the IdTrabajo property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.IdSesiones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.IdTrabajo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Denominacion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Descripcion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Fecha">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.IdVideo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.IdSensorEDR">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.IdSensorEDL">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Experiencias">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Marcas">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Trabajos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.TrabajosReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Videos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.VideosReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Sensores_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Sensores_DataReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Sensores_Data1">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Sesiones.Sensores_Data1Reference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Trabajos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Trabajos.CreateTrabajos(System.Int32)">
+ <summary>
+ Create a new Trabajos object.
+ </summary>
+ <param name="idTrabajos">Initial value of the IdTrabajos property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos.IdTrabajos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos.descripcion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos.IdVideo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos.Denominacion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos.Marcas">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos.Sesiones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos.Videos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos.VideosReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos.Trabajos_Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Trabajos_Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Trabajos_Metadatos.CreateTrabajos_Metadatos(System.Int32,System.Int32,System.Int32)">
+ <summary>
+ Create a new Trabajos_Metadatos object.
+ </summary>
+ <param name="idTrabajos_Metadatos">Initial value of the IdTrabajos_Metadatos property.</param>
+ <param name="idTrabajo">Initial value of the IdTrabajo property.</param>
+ <param name="idMetadato">Initial value of the IdMetadato property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.IdTrabajos_Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.IdTrabajo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.IdMetadato">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.IdMetadatos_Coleccion_Dato_DefaultValue">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.Experiencias_Trabajos_Metadata">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.MetadatosReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.Metadatos_Colecciones_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.Metadatos_Colecciones_DataReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.Trabajos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Trabajos_Metadatos.TrabajosReference">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.Videos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.Videos.CreateVideos(System.Int32)">
+ <summary>
+ Create a new Videos object.
+ </summary>
+ <param name="idVideos">Initial value of the IdVideos property.</param>
+</member>
+<member name="P:CapaDatosSociograph.Videos.IdVideos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Videos.Denominacion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Videos.Descripcion">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Videos.FechaCaptura">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Videos.URI">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Videos.Sesiones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.Videos.Trabajos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="T:CapaDatosSociograph.SocioGraph">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.#ctor">
+ <summary>
+ Initializes a new SocioGraph object using the connection string found in the 'SocioGraph' section of the application configuration file.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.#ctor(System.String)">
+ <summary>
+ Initialize a new SocioGraph object.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.#ctor(System.Data.EntityClient.EntityConnection)">
+ <summary>
+ Initialize a new SocioGraph object.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Experiencias">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Experiencias_Trabajos_Metadata">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Individuos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Individuos_Metadatos_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Marcas">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Marcas_Tipo">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Metadatos_Colecciones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Metadatos_Colecciones_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Sensores">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Sensores_Data">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Sesiones">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Trabajos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Trabajos_Metadatos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="P:CapaDatosSociograph.SocioGraph.Videos">
+ <summary>
+ No Metadata Documentation available.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToExperiencias(CapaDatosSociograph.Experiencias)">
+ <summary>
+ Deprecated Method for adding a new object to the Experiencias EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToExperiencias_Trabajos_Metadata(CapaDatosSociograph.Experiencias_Trabajos_Metadata)">
+ <summary>
+ Deprecated Method for adding a new object to the Experiencias_Trabajos_Metadata EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToIndividuos(CapaDatosSociograph.Individuos)">
+ <summary>
+ Deprecated Method for adding a new object to the Individuos EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToIndividuos_Metadatos_Data(CapaDatosSociograph.Individuos_Metadatos_Data)">
+ <summary>
+ Deprecated Method for adding a new object to the Individuos_Metadatos_Data EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToMarcas(CapaDatosSociograph.Marcas)">
+ <summary>
+ Deprecated Method for adding a new object to the Marcas EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToMarcas_Tipo(CapaDatosSociograph.Marcas_Tipo)">
+ <summary>
+ Deprecated Method for adding a new object to the Marcas_Tipo EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToMetadatos(CapaDatosSociograph.Metadatos)">
+ <summary>
+ Deprecated Method for adding a new object to the Metadatos EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToMetadatos_Colecciones(CapaDatosSociograph.Metadatos_Colecciones)">
+ <summary>
+ Deprecated Method for adding a new object to the Metadatos_Colecciones EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToMetadatos_Colecciones_Data(CapaDatosSociograph.Metadatos_Colecciones_Data)">
+ <summary>
+ Deprecated Method for adding a new object to the Metadatos_Colecciones_Data EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToSensores(CapaDatosSociograph.Sensores)">
+ <summary>
+ Deprecated Method for adding a new object to the Sensores EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToSensores_Data(CapaDatosSociograph.Sensores_Data)">
+ <summary>
+ Deprecated Method for adding a new object to the Sensores_Data EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToSesiones(CapaDatosSociograph.Sesiones)">
+ <summary>
+ Deprecated Method for adding a new object to the Sesiones EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToTrabajos(CapaDatosSociograph.Trabajos)">
+ <summary>
+ Deprecated Method for adding a new object to the Trabajos EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToTrabajos_Metadatos(CapaDatosSociograph.Trabajos_Metadatos)">
+ <summary>
+ Deprecated Method for adding a new object to the Trabajos_Metadatos EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+<member name="M:CapaDatosSociograph.SocioGraph.AddToVideos(CapaDatosSociograph.Videos)">
+ <summary>
+ Deprecated Method for adding a new object to the Videos EntitySet. Consider using the .Add method of the associated ObjectSet(Of T) property instead.
+ </summary>
+</member>
+</members>
+</doc>

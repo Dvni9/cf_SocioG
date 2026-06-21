@@ -1,0 +1,52 @@
+C:\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.vbprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.FormSelector.resources
+C:\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.HeaderedFormGraph.resources
+C:\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.Resources.resources
+C:\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.vbproj.GenerateResource.Cache
+C:\Proyectos\trunk\SCGViewer\bin\Debug\SCGViewer.exe.config
+C:\Proyectos\trunk\SCGViewer\bin\Debug\SCGViewer.exe
+C:\Proyectos\trunk\SCGViewer\bin\Debug\SCGViewer.pdb
+C:\Proyectos\trunk\SCGViewer\bin\Debug\SCGViewer.xml
+C:\Proyectos\trunk\SCGViewer\bin\Debug\IconMM.Charting.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Ionic.Zip.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.Business.Common.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.Business.JCamp.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.UI.ChartingForms.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.UI.Common.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\StructureMap.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\IconMM.Forms.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\ZedGraph.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\AxInterop.WMPLib.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\NCalc.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\fastJSON.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Interop.WMPLib.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\EPPlus.dll
+C:\Proyectos\trunk\SCGViewer\bin\Debug\IconMM.Charting.pdb
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.Business.Common.pdb
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.Business.Common.xml
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.Business.JCamp.pdb
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.Business.JCamp.xml
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.UI.ChartingForms.pdb
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.UI.ChartingForms.xml
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.UI.Common.pdb
+C:\Proyectos\trunk\SCGViewer\bin\Debug\Sociograph.UI.Common.xml
+C:\Proyectos\trunk\SCGViewer\bin\Debug\StructureMap.pdb
+C:\Proyectos\trunk\SCGViewer\bin\Debug\IconMM.Forms.pdb
+C:\Proyectos\trunk\SCGViewer\bin\Debug\ZedGraph.pdb
+C:\Proyectos\trunk\SCGViewer\bin\Debug\fastJSON.pdb
+C:\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.exe
+C:\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.xml
+C:\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.pdb
+C:\Proyectos\trunk\SCGViewer\bin\Debug\SCGViewer.exe.manifest
+C:\Proyectos\trunk\SCGViewer\bin\Debug\SCGViewer.application
+C:\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.exe.manifest
+C:\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.application
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.vbprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.FormSelector.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.HeaderedFormGraph.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.Resources.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.vbproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.vbproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.exe
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.xml
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\SCGViewer\obj\x86\Debug\SCGViewer.pdb

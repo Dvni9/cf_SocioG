@@ -1,0 +1,31 @@
+C:\Proyectos\bin\Debug\ZedGraph.dll
+C:\Proyectos\bin\Debug\ZedGraph.pdb
+C:\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.csprojResolveAssemblyReference.cache
+C:\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.ZedGraphControl.resources
+C:\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.ZedGraph.ZedGraphControl.resources
+C:\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.ZedGraph.ZedGraphLocale.resources
+C:\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.csproj.GenerateResource.Cache
+C:\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.dll
+C:\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.pdb
+F:\Software SG\Proyectos\bin\Debug\ZedGraph.dll
+F:\Software SG\Proyectos\bin\Debug\ZedGraph.pdb
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.csprojAssemblyReference.cache
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.ZedGraphControl.resources
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.ZedGraph.ZedGraphControl.resources
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.ZedGraph.ZedGraphLocale.resources
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.csproj.GenerateResource.cache
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.csproj.CoreCompileInputs.cache
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.csproj.CopyComplete
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.dll
+F:\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\bin\Debug\ZedGraph.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\bin\Debug\ZedGraph.pdb
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.csprojAssemblyReference.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.ZedGraphControl.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.ZedGraph.ZedGraphControl.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.ZedGraph.ZedGraphLocale.resources
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.csproj.GenerateResource.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.csproj.CoreCompileInputs.cache
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.csproj.CopyComplete
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.dll
+C:\Users\maxpowel\Desktop\SOCIOGRAPH\Software SG\Proyectos\trunk\ZedGraph\obj\Debug\ZedGraph.pdb
